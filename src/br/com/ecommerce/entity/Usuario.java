@@ -18,7 +18,7 @@ public abstract class Usuario {
     public Long getId() {
         return id;
     }
-    
+
     public String getUser() {
         return user;
     }
@@ -35,5 +35,7 @@ public abstract class Usuario {
         this.senha = senha;
     }
 
-
+    public boolean senhaValida(String senhaDigitada) {
+        return this.senha.equals(senhaDigitada);
+    }
 }
